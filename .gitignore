@@ -1,0 +1,16 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Large datasets, checkpoints, and generated outputs
+data/
+checkpoints/
+outputs/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.zip
